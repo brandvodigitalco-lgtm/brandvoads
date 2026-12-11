@@ -104,3 +104,18 @@ Response time matters more than any setting: answer new ad chats within 10 minut
 ## Route 3: Automated form or bot (needs your approval)
 
 A WhatsApp Flows form (a native in-chat form) or a fully automatic bot needs the WhatsApp Business Platform (Cloud API) through a provider such as Interakt, AiSensy, WATI or Meta's own Cloud API. Moving the number to the platform (or enabling coexistence) changes the WhatsApp number setup, so it is not done. Recommended only after the first 14 days show the lead volume is worth the provider fee.
+
+## Status update (2026-12-12): in-ad form built
+
+The Route 1 form now exists in Ads Manager on ad "AD_ML_ONE_TEAM | Video 9x16 | Kochi", template **Brandvo Kochi Qualification Form** (Conversations > "Collect info with a form on WhatsApp"). It holds 8 items, the platform maximum:
+
+1. Full name
+2. Company name
+3. Business category (single choice): Real Estate; Healthcare / Clinic / Hospital; Restaurant / Cafe / Hotel; Interior / Architecture; Retail / E-commerce; Education / Training; Other
+4. Business location (single choice): Kochi; Elsewhere in Ernakulam; Other location
+5. Services needed (multiple choice): Complete Digital Marketing; Meta Ads; Social Media Management; Website Development; SEO / Google Ads; Branding & Creative
+6. Monthly marketing budget (single choice): Below ₹10,000; ₹10,000 - ₹20,000; ₹20,000 - ₹40,000; ₹40,000 - ₹75,000; Above ₹75,000
+7. When do you want to start? (single choice): Immediately; Within 15 days; Within one month; Just exploring
+8. Biggest challenge (paragraph): "What is your biggest marketing challenge right now?"
+
+Saved as an unpublished edit. Not tested yet. Meta notes the form template cannot run on the WhatsApp Status placement, so that one placement is skipped.
