@@ -46,3 +46,14 @@ Both ads use the same video and CTA **Send WhatsApp message**. No results, clien
 - Malayalam is written in the same Manglish-mix style as the video subtitles (English service names kept in English). Have a native speaker on your team read it once before launch.
 - "Free growth consultation" is the offer from your project brief. If the sales team cannot deliver a consultation within 24 hours of a Hot lead, change it to "free digital marketing audit".
 - Avoid adding "lowest cost", "guaranteed leads" or follower/sales numbers.
+
+## Update 2026-12-12: qualified-leads-only version (live copy in Ads Manager)
+
+The third paragraph of both primary texts now filters out non-buyers. Description changed to **"For business owners investing ₹10k+/month"**.
+
+- English: "This is for business owners with a monthly marketing budget of ₹10,000 or more. Not for job seekers, students or freelancers. Tap "Send WhatsApp message", answer 8 quick questions (about 1 minute), and our strategist will get back to you with a free growth consultation slot."
+- Malayalam: "മാസം ₹10,000-ൽ കൂടുതൽ marketing-ൽ invest ചെയ്യാൻ തയ്യാറായ ബിസിനസ് ഉടമകൾക്ക് മാത്രം. ജോലി അന്വേഷിക്കുന്നവർക്കും വിദ്യാർത്ഥികൾക്കും freelancers-നും ഉള്ളതല്ല. "Send WhatsApp message" ടാപ്പ് ചെയ്ത് 8 ചെറിയ ചോദ്യങ്ങൾക്ക് മറുപടി നൽകൂ (1 മിനിറ്റ്). ഒരു free growth consultation-നായി ഞങ്ങളുടെ strategist നിങ്ങളെ ബന്ധപ്പെടും."
+
+₹10,000 matches the lower edge of "Warm" in lead-scoring.md, so Hot and Warm leads are not scared off.
+
+Ad set change the same day: age is now a hard limit of 28–55 (was a 28–60 suggestion with 25 as the hard minimum). Meta keeps detailed targeting (business owners, Page admins, entrepreneurship, top-20% income) as suggestions only in an Advantage+ leads campaign, and the performance goal (Maximise conversations) is locked after publishing.
